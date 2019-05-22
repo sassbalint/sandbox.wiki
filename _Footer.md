@@ -1,0 +1,1 @@
+[nyitólap](https://github.com/sassbalint/sandbox/wiki)
